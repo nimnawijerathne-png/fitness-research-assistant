@@ -7,6 +7,11 @@ import uuid
 class ResearchRequest:
     query: str
     trace_id: str = field(default_factory=lambda: str(uuid.uuid4())[:8])
+@dataclass
+class PlanResult:
+    original_query: str
+    sub_questions: List[str]
+    trace_id: str
 
 
 @dataclass

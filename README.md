@@ -154,3 +154,9 @@ Can exercise help with anxiety or depression?
 
 Small talk: "Hey, how's it going?"
 Out of scope: "What's the capital of France?" or "Can you diagnose my knee pain?"
+
+## 10. Screenshots
+
+![ example](docs/screenshots/1.png)
+![example](docs/screenshots/2.png)
+![example](docs/screenshots/3.png)

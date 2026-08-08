@@ -1,0 +1,11 @@
+Fitness Trackers and Wearable Accuracy
+
+Consumer fitness trackers and smartwatches generally measure heart rate using photoplethysmography (optical sensors detecting blood flow changes through the skin), which tends to be reasonably accurate during steady-state activity but less reliable during high-intensity interval training or exercises involving significant wrist movement, such as weightlifting or boxing.
+
+Calorie burn estimates from wearable devices are widely considered among their least accurate metrics, with research studies commonly finding error margins of 20-40% or more compared to laboratory-measured energy expenditure, meaning these figures are better used as a rough relative trend indicator than a precise daily calorie count.
+
+Step counting and distance tracking are generally more reliable metrics on modern wearables, though accuracy can still be affected by arm swing patterns, device placement, and terrain, particularly during activities like cycling or using a stroller where the wrist doesn't move in a typical walking pattern.
+
+Sleep tracking on consumer wearables (distinguishing sleep stages like light, deep, and REM sleep) has shown moderate but imperfect correlation with clinical polysomnography (the gold-standard lab sleep study), making wearable sleep data useful for spotting personal trends over time rather than as a precise clinical measurement.
+
+Despite accuracy limitations in specific metrics, research has associated wearable device use with modestly increased physical activity levels in some populations, suggesting their behavioral/motivational value (via goal-setting, reminders, and self-monitoring) may matter as much as the precision of any individual metric they report.

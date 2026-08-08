@@ -5,14 +5,14 @@ nutrition, sleep, and recovery questions by routing queries to specialised
 agents, grounding answers in a curated research corpus (RAG), and
 self-critiquing its own output before responding.
 
-**Live demo:** [ ] paste your Streamlit Cloud URL here once deployed
+**Live demo:** [ https://fitness-research-assistant-2s4ap3wig6hcpwzpi2bfmb.streamlit.app/ ] 
 
 ## 1. Project Description
 
 People often get fitness and nutrition advice from social media that
 contradicts established research or guidelines. This assistant answers
 questions by retrieving relevant passages from a curated set of research
-summaries covering strength training, cardio, nutrition, sleep, recovery,
+summaries covering strength training, cardio, nutrition, sleep, recovery, 
 injury prevention, and related topics — then produces a grounded,
 cited answer instead of guessing.
 
@@ -89,7 +89,7 @@ streamlit run streamlit_app.py
 
 ## 7. Deployment
 
-Deployed on Streamlit Community Cloud at: [ ] paste your live URL
+Deployed on Streamlit Community Cloud at: [ https://fitness-research-assistant-2s4ap3wig6hcpwzpi2bfmb.streamlit.app/ ] 
 
 ## 8. Known Limitations
 
@@ -98,3 +98,59 @@ Deployed on Streamlit Community Cloud at: [ ] paste your live URL
 - The corpus covers general population guidance only.
 - No persistent memory across sessions.
 - English-language sources only.
+
+## 9. sample questions list
+
+-Strength training & progression
+
+How much protein do I need per day if I'm doing strength training?
+What is progressive overload and why does it matter?
+How long does it take to see strength gains as a beginner?
+What's the difference between training for strength vs hypertrophy?
+
+-Cardio
+
+What's the difference between HIIT and steady-state cardio for fat loss?
+How many minutes of cardio should I do per week?
+
+-Nutrition
+
+What macronutrient ratio is best for building muscle?
+Does protein timing actually matter, or just total daily intake?
+Is a caloric deficit necessary for weight loss?
+
+-Hydration
+
+How much water should I drink during exercise?
+How can I tell if I'm dehydrated?
+
+-Sleep & recovery
+
+How many hours of sleep do I need to recover from workouts?
+What's a deload week and when should I take one?
+How long should I rest between training the same muscle group?
+
+-Injury prevention & mobility
+
+Should I stretch before or after a workout?
+What's the 10% rule for avoiding overuse injuries?
+
+-Supplements
+
+Is creatine safe to take long-term?
+Do I need BCAAs if I already eat enough protein?
+
+-Special populations
+
+Should older adults do strength training?
+How does the menstrual cycle affect training performance?
+
+-Lifestyle
+
+Does alcohol affect muscle recovery?
+Can exercise help with anxiety or depression?
+
+-Testing the other two router branches
+
+Small talk: "Hey, how's it going?"
+Out of scope: "What's the capital of France?" or "Can you diagnose my knee pain?"

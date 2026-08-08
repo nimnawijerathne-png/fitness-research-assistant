@@ -62,11 +62,14 @@ traced end-to-end across all three agents.
 
 ## 5. RAG Pipeline
 
-- **Corpus**: 21 original documents covering strength training,
+- **Corpus**: - **Corpus**: 31 original documents covering strength training,
   progressive overload, cardio, macronutrients, protein intake,
   hydration, sleep, recovery, injury prevention, mobility, mental
-  health, caffeine, alcohol, aging, supplements, and menstrual cycle
-  considerations.
+  health, caffeine, alcohol, aging, supplements, menstrual cycle
+  considerations, warm-up technique, post-workout nutrition timing,
+  bodyweight/home training, muscle-building nutrition, yoga, common
+  fitness myths, wearable device accuracy, plant-based nutrition,
+  posture/desk work, and youth exercise guidelines.
 - **Chunking strategy**: recursive character splitting, 500 characters
   per chunk with 50-character overlap.
 - **Embedding model**: `all-MiniLM-L6-v2` via sentence-transformers.
